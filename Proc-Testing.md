@@ -13,8 +13,8 @@ order_params - JE
 - [x] 10 lipids rotated 90 degrees insane.py
 - [x] Visual comparison order parameter
 - [x] Single test Average lipid OP over single frame(average using .npy files)
-- [] Test new nougat changes on OP
-- [] Multiple test Average lipid OP over multiple frames(average using .npy files) 
+- [ ] Test new nougat changes on OP
+- [ ] Multiple test Average lipid OP over multiple frames(average using .npy files) 
 
 **In Testing Queue**(Can be worked on)
 tail_analyzer\
